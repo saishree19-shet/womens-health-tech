@@ -15,4 +15,4 @@ const app = initializeApp(firebaseConfig);
 export const auth = getAuth(app);
 export const db = getFirestore(app);
 console.log("Current VITE_FIREBASE_API_KEY being used:", import.meta.env.VITE_FIREBASE_API_KEY);
-
+console.log("DEBUG: Config being used:", firebaseConfig);
